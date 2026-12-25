@@ -26,7 +26,7 @@ classifiers = [
 ]
 dependencies = [
   "yt-dlp>=2024.1.1",
-  "imageio-ffmpeg>=0.4.9",
+  "imageio-ffmpeg>=0.8.2",
   "pillow>=10.0.0",
 ]
 
